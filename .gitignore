@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+results/*.npz
+results/*.log
+results/jev_cache_*.jsonl
+# personal notes, kept local
+REPORT.md
+IDEA1_EXPLAINED.md
